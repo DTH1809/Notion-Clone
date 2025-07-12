@@ -41,5 +41,16 @@
     "lint-staged": "^16.1.2",
     "tailwindcss": "^4",
     "typescript": "^5"
+  },
+  "lint-staged": {
+    "*.{js,jsx,ts,tsx}": [
+      "eslint --fix",
+      "prettier --write",
+      "git add"
+    ],
+    "*.{css,scss,md,json}": [
+      "prettier --write",
+      "git add"
+    ]
   }
 }
